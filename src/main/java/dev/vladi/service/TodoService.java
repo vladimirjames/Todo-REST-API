@@ -1,5 +1,6 @@
 package dev.vladi;
 import dev.vladi.entity.Todo;
+import dev.vladi.repository.TodoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
